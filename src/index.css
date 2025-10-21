@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-gray-300;
+  }
+  
+  body {
+    @apply bg-white text-gray-900;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer components {
+  .sidebar {
+    @apply bg-gray-800 border-r border-gray-700;
+  }
+  
+  .editor-container {
+    @apply bg-gray-900;
+  }
+  
+  .preview-container {
+    @apply bg-white;
+  }
+  
+  .file-item {
+    @apply flex items-center px-2 py-1 text-sm hover:bg-gray-700 cursor-pointer;
+  }
+  
+  .file-item.active {
+    @apply bg-blue-600 text-white;
+  }
+  
+  .folder-item {
+    @apply flex items-center px-2 py-1 text-sm hover:bg-gray-700 cursor-pointer;
+  }
+}
